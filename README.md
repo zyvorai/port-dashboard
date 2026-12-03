@@ -40,7 +40,7 @@ A free menu-bar app that lists every listening TCP and UDP port with its process
 | | |
 | --- | --- |
 | **Get it** | [Port Dashboard 1.0.0](https://github.com/zyvorai/port-dashboard/releases/tag/v1.0.0): `PortDashboard-1.0.0.dmg` and its `.sha256` |
-| **SHA-256** | `c0f16033dbd21da1124898b22742a0ff22fa6b5503cce643cb0ab28d8a687bb6` |
+| **SHA-256** | `94a1d8fb57de8692c89fe21cc6fa9b726114aad55d714f316dc70df7e5dc25f7` |
 | **Price** | Free. No licence key, no account. |
 | **Requirements** | macOS 27 or later, Apple silicon |
 | **Notarized** | Developer ID signed and notarized by Apple, so Gatekeeper opens it normally |
