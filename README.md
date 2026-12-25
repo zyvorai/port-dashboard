@@ -2,6 +2,8 @@
 
 <img src="docs/assets/hero.svg" width="100%" alt="Port Dashboard: what is listening on your Mac.">
 
+<p align="center"><b>&quot;Port already in use&quot; answered from the menu bar: who, which project, and a safe way to stop it.</b></p>
+
 [![Release](https://img.shields.io/github/v/release/zyvorai/port-dashboard?label=release&color=0071e3)](https://github.com/zyvorai/port-dashboard/releases)
 [![License: Freeware](https://img.shields.io/badge/license-Freeware-0071e3)](LICENSE)
 
@@ -28,14 +30,50 @@ The DMG is Developer ID signed and notarized by Apple. Full steps: [Install](doc
 
 ## What you get
 
-| Feature | What it does |
-|---|---|
-| **One list** | Listening TCP and bound UDP ports with process, pid, the git project folder it runs from, memory and who can reach it. Refreshes every three seconds. |
-| **Filter** | By port, process or project, or by All, TCP, UDP or Exposed. |
-| **Open and copy** | Open a TCP port in your browser or copy its URL. |
-| **Safe stop** | A confirmation, then SIGTERM. If the process is still running, a second confirmation before Force Kill. |
-| **Guard rails** | Your own processes only; never pid 0 or 1, never itself, never when running as root. The pid is re-checked by start time before any signal. |
-| **Private** | No network code, no entitlements, no analytics or telemetry. [Privacy](docs/PRIVACY.md) |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**One list**<br>
+Listening TCP and bound UDP ports with process, pid, the git project folder it runs from, memory and who can reach it. Refreshes every three seconds.
+
+</td>
+<td width="50%" valign="top">
+
+**Filter**<br>
+By port, process or project, or by All, TCP, UDP or Exposed.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Open and copy**<br>
+Open a TCP port in your browser or copy its URL.
+
+</td>
+<td width="50%" valign="top">
+
+**Safe stop**<br>
+A confirmation, then SIGTERM. If the process is still running, a second confirmation before Force Kill.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Guard rails**<br>
+Your own processes only; never pid 0 or 1, never itself, never when running as root. The pid is re-checked by start time before any signal.
+
+</td>
+<td width="50%" valign="top">
+
+**Private**<br>
+No network code, no entitlements, no analytics or telemetry. [Privacy](docs/PRIVACY.md)
+
+</td>
+</tr>
+</table>
 
 ## Limits
 
