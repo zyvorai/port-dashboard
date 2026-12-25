@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/social/port-dashboard-banner-dark.png">
-  <img src="docs/social/port-dashboard-banner-light.png" width="840" alt="Port Dashboard: what is listening on your Mac.">
-</picture>
+<img src="docs/assets/hero.svg" width="100%" alt="Port Dashboard: what is listening on your Mac.">
 
 [![Release](https://img.shields.io/github/v/release/zyvorai/port-dashboard?label=release&color=0071e3)](https://github.com/zyvorai/port-dashboard/releases)
 [![License: Freeware](https://img.shields.io/badge/license-Freeware-0071e3)](LICENSE)
