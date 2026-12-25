@@ -1,66 +1,58 @@
 <div align="center">
 
-<img src="social/og.png" width="840" alt="Port Dashboard: what is listening on your Mac. The menu-bar popover lists ports with process, project and memory. Sample data." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/social/port-dashboard-banner-dark.png">
+  <img src="docs/social/port-dashboard-banner-light.png" width="840" alt="Port Dashboard: what is listening on your Mac.">
+</picture>
 
-# Port Dashboard
+[![Release](https://img.shields.io/github/v/release/zyvorai/port-dashboard?label=release&color=0071e3)](https://github.com/zyvorai/port-dashboard/releases)
+[![License: Freeware](https://img.shields.io/badge/license-Freeware-0071e3)](LICENSE)
 
-### What is listening on your Mac.
-
-A free menu-bar app that lists every listening TCP and UDP port with its process, project folder and memory. Open it, copy its URL, or stop it.
-
-<br />
-
-**[Download for Mac](https://github.com/zyvorai/port-dashboard/releases/tag/v1.0.0)** &nbsp;·&nbsp; [Website](https://zyvorai.github.io/port-dashboard/) &nbsp;·&nbsp; [Docs](docs/)
-
-`PortDashboard-1.0.0.dmg` · free · macOS 27 or later · Apple silicon · signed and notarized
+[Quickstart](#quickstart) &nbsp;·&nbsp; [Documentation](#documentation) &nbsp;·&nbsp; [Website](https://zyvorai.github.io/port-dashboard/)
 
 </div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/ux/hero-dark.png">
+  <img alt="The Port Dashboard popover listing ports with process, project, scope and memory, beside its About window. Sample data." src="docs/ux/hero-light.png" width="840">
+</picture>
 
-## Highlights
+*Rendered from the app's own views with invented sample rows, not a live capture.*
 
-- **Every listening port, one list.** Listening TCP and bound UDP ports with the process and pid, the git project folder it runs from, its memory, and who can reach it. Refreshes every three seconds.
-- **Find it fast.** Filter by port, process or project, or by All / TCP / UDP / Exposed.
-- **Open and copy.** Open a TCP port in your browser or copy its URL.
-- **Safe stop.** A confirmation, then SIGTERM. If the process is still running, a second confirmation before Force Kill (SIGKILL).
-- **Native macOS 27.** Liquid Glass, light and dark, keyboard shortcuts, VoiceOver labels, Reduce Motion and Reduce Transparency respected.
+## Quickstart
 
-## See it
+You need macOS 27 or later on Apple silicon. It is free: no licence key, no account.
 
-*Rendered from the app's own views with invented sample rows (not a live capture of a running session).*
+1. Download the DMG and its `.sha256` file from the [latest release](https://github.com/zyvorai/port-dashboard/releases/latest).
+2. Check it: `shasum -a 256 -c PortDashboard-*.dmg.sha256`.
+3. Drag **Port Dashboard** to Applications, open it, and click its menu-bar icon.
 
-| Popover | Stop confirmation | About |
-| --- | --- | --- |
-| <img src="docs/ux/popover-light.png" alt="Port Dashboard popover, light, sample data" width="280" /> | <img src="docs/ux/confirm-light.png" alt="Inline stop confirmation, light, sample data" width="280" /> | <img src="docs/ux/about-light.png" alt="About window, light, sample rendering" width="280" /> |
-| <img src="docs/ux/popover-dark.png" alt="Port Dashboard popover, dark, sample data" width="280" /> | <img src="docs/ux/confirm-dark.png" alt="Inline stop confirmation, dark, sample data" width="280" /> | <img src="docs/ux/about-dark.png" alt="About window, dark, sample rendering" width="280" /> |
+The DMG is Developer ID signed and notarized by Apple. Full steps: [Install](docs/INSTALL.md).
 
-## Download
+## What you get
 
-| | |
-| --- | --- |
-| **Get it** | [Port Dashboard 1.0.0](https://github.com/zyvorai/port-dashboard/releases/tag/v1.0.0): `PortDashboard-1.0.0.dmg` and its `.sha256` |
-| **SHA-256** | `94a1d8fb57de8692c89fe21cc6fa9b726114aad55d714f316dc70df7e5dc25f7` |
-| **Price** | Free. No licence key, no account. |
-| **Requirements** | macOS 27 or later, Apple silicon |
-| **Notarized** | Developer ID signed and notarized by Apple, so Gatekeeper opens it normally |
-
-Install steps: [docs/INSTALL.md](docs/INSTALL.md).
-
-## Privacy and safety
-
-- **No network.** The app contains no network code and is signed with **no entitlements**.
-- **No account, no analytics, no telemetry.** Nothing leaves your Mac. See [docs/PRIVACY.md](docs/PRIVACY.md).
-- **Safe-kill guard.** Own-user processes only; never pid 0 or 1, never Port Dashboard itself, never when running as root. The process is re-checked by start time right before any signal, so a reused pid is never signalled. See [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md).
+| Feature | What it does |
+|---|---|
+| **One list** | Listening TCP and bound UDP ports with process, pid, the git project folder it runs from, memory and who can reach it. Refreshes every three seconds. |
+| **Filter** | By port, process or project, or by All, TCP, UDP or Exposed. |
+| **Open and copy** | Open a TCP port in your browser or copy its URL. |
+| **Safe stop** | A confirmation, then SIGTERM. If the process is still running, a second confirmation before Force Kill. |
+| **Guard rails** | Your own processes only; never pid 0 or 1, never itself, never when running as root. The pid is re-checked by start time before any signal. |
+| **Private** | No network code, no entitlements, no analytics or telemetry. [Privacy](docs/PRIVACY.md) |
 
 ## Limits
 
 - Without administrator rights macOS exposes only this account's sockets, so services run by other users are not listed.
-- It has been verified by its automated self-tests and a launch check. It has **not yet been clicked through by a human on a clean Mac**.
+- It has been verified by its automated self-tests and a launch check. It has not yet been clicked through by a human on a clean Mac.
 
 ## Documentation
 
-[Install](docs/INSTALL.md) · [How it works](docs/HOW-IT-WORKS.md) · [FAQ](docs/FAQ.md) · [Privacy](docs/PRIVACY.md) · [Uninstall](docs/UNINSTALL.md) · [Changelog](CHANGELOG.md)
+| Topic | Pages |
+|---|---|
+| Install and uninstall | [Install](docs/INSTALL.md) · [Uninstall](docs/UNINSTALL.md) |
+| How it works | [How it works](docs/HOW-IT-WORKS.md) |
+| Privacy | [Privacy](docs/PRIVACY.md) · [Security](SECURITY.md) |
+| Questions and changes | [FAQ](docs/FAQ.md) · [Changelog](CHANGELOG.md) |
 
 ## Licence
 
