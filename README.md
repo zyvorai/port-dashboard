@@ -93,4 +93,4 @@ No network code, no entitlements, no analytics or telemetry. [Privacy](docs/PRIV
 
 Port Dashboard is free to use for personal and commercial purposes. It is proprietary software: no redistribution, no reverse engineering, provided as is. See [LICENSE](LICENSE). This repository contains documentation and release downloads only; the source code is private.
 
-&copy; 2026 ZYVORAI LABS PRIVATE LIMITED · [zyvor.dev](https://zyvor.dev)
+&copy; 2027 ZYVORAI LABS PRIVATE LIMITED · [zyvor.dev](https://zyvor.dev)
